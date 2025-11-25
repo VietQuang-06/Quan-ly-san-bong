@@ -1,0 +1,386 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #333;
+}
+
+/* Header */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b2e59;
+  color: #fff;
+  padding: 10px 20px;
+}
+.site-header .logo {
+  display: flex;
+  align-items: center;
+}
+.site-header .logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+.site-header nav a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.site-header .btn-login {
+  background: #f39c12;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+/* Banner */
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: #eaf3ff;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+/* Banner text hiệu ứng xuất hiện */
+.banner-text {
+  max-width: 400px;
+  animation: slideIn 1.2s ease-out;
+}
+@keyframes slideIn {
+  from { 
+    transform: translateX(-50px); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateX(0); 
+    opacity: 1; 
+  }
+}
+
+/* Button bắt đầu */
+.btn-primary {
+  background: #e74c3c;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Feature box hiệu ứng */
+.feature {
+  width: 280px;
+  margin: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.feature:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  border: 1px solid #0b2e59;
+}
+
+/* Ảnh banner zoom nhẹ */
+.banner-image img {
+  max-width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.6s ease;
+}
+.banner-image img:hover {
+  transform: scale(1.05);
+}
+
+
+/* Features */
+.features {
+  padding: 50px 20px;
+  text-align: center;
+}
+.features h3 {
+  margin-bottom: 2rem;
+}
+.feature-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.feature {
+  width: 280px;
+  margin: 10px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.feature img {
+  height: 120px;
+  margin-bottom: 15px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* Footer */
+/* ===== Footer dùng chung ===== */
+html, body {
+  height: 100%;           
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;                
+}
+
+footer {
+  background: #0b2e59;
+  color: #fff;
+  text-align: center;
+  padding: 15px 10px;
+  margin-top: auto;       
+}
+
+footer .footer-content p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+
+/* Login page */
+.login-body {
+  background: linear-gradient(135deg, #0b2e59, #1d5fa6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 380px;
+  padding: 15px;
+}
+
+.login-box {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 25px;
+  color: #0b2e59;
+  font-size: 24px;
+}
+
+/* input với icon */
+.input-icon {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  background: #f9f9f9;
+}
+.input-icon span {
+  margin-right: 8px;
+  font-size: 18px;
+}
+.input-icon input {
+  border: none;
+  outline: none;
+  flex: 1;
+  background: transparent;
+  font-size: 15px;
+  padding: 5px 0;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #0b2e59;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+}
+button:hover {
+  background: #09406e;
+  transform: scale(1.05);
+}
+
+.error {
+  background: #ffe5e5;
+  color: #d8000c;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.extra-link {
+  margin-top: 15px;
+}
+.extra-link a {
+  color: #0b2e59;
+  font-weight: bold;
+  text-decoration: none;
+}
+.extra-link a:hover {
+  text-decoration: underline;
+}
+
+/* hiệu ứng slide in */
+.animate-slide {
+  animation: slideIn 0.8s ease-out;
+}
+@keyframes slideIn {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.login-title {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+.subtitle {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+/* Admin dashboard */
+.admin-body {
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  padding: 30px;
+  text-align: center;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.stat-box {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  width: 200px;
+  transition: all 0.3s ease;
+}
+.stat-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.stat-box h3 {
+  font-size: 28px;
+  margin: 0;
+  color: #0b2e59;
+}
+.stat-box p {
+  margin: 5px 0 0;
+  font-size: 16px;
+  color: #555;
+}
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #0b2e59;
+  color: #fff;
+  padding: 20px;
+}
+.sidebar h2 {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+.sidebar ul li {
+  margin: 15px 0;
+}
+.sidebar ul li a {
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  font-weight: bold;
+}
+.sidebar ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 30px;
+  background: #f4f6f9;
+}
+.stats {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+.stat-box {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.stat-box h3 {
+  margin: 0;
+  font-size: 26px;
+  color: #0b2e59;
+}
+.admin-info {
+  margin-top: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.admin-info h2 {
+  margin-top: 0;
+  color: #0b2e59;
+}
+.admin-info ul {
+  padding-left: 20px;
+}
